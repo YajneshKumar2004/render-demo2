@@ -1,0 +1,5 @@
+"public" is folder where we put all HTML pages
+for static pages
+
+
+anything which is static can be put in this folder
